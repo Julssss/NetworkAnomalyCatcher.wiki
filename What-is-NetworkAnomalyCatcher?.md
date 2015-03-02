@@ -1,1 +1,1 @@
-is
+The main goal of this program is 
