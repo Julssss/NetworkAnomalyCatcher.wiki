@@ -1,6 +1,5 @@
 ### NetworkAnomalyCtacher 
-is a software program that allows you to protect your network from network anomalies that can cause attacks. 
-Know more details about the project by links below.
+is simulation program of anomaly detection methods that have wide usage in network-based intrusion detection systems. Know more details about the project by links below.
  
 * [What is NetworkAnomalyCatcher?](https://github.com/Julssss/NetworkAnomalyCatcher/wiki/What-is-NetworkAnomalyCatcher%3F)
 * [Development details](https://github.com/Julssss/NetworkAnomalyCatcher/wiki/Development-deatails)
