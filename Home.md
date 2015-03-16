@@ -3,5 +3,5 @@ is simulation program of anomaly detection methods that have wide usage in netwo
  
 * [What is NetworkAnomalyCatcher?](https://github.com/Julssss/NetworkAnomalyCatcher/wiki/What-is-NetworkAnomalyCatcher%3F)
 * [Development details](https://github.com/Julssss/NetworkAnomalyCatcher/wiki/Development-deatails)
-* [User Guide](https://github.com/Julssss/NetworkAnomalyCatcher/wiki/User-Guide)
+* [Setup & Use](https://github.com/Julssss/NetworkAnomalyCatcher/wiki/Setup-&-Use)
 * [Technical Documentation](https://github.com/Julssss/NetworkAnomalyCatcher/wiki/Technical-Documentation)
