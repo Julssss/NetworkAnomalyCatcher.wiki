@@ -20,5 +20,22 @@ _OS:_ Windows XP, 2000, 2003, Vista, 7 and 8
 
    5. Then if the window with message 'Do you want to allow the folowing program from an unknown publisher to make changes to this computer?' appears, click 'Yes' button.  
 
-                                         
-                        
+   6. Wait until the setup ends. Now you have GPSS World program on your computer.
+
+* Now you can download NetworkAnomalyCatcher
+   
+   1. Download NetworkAnomalyCatcher from [here](https://github.com/Julssss/NetworkAnomalyCatcher/wiki)
+
+   2. Clicking on the link above you will download 'NetworkAnomalyCatcher.rar' archive
+
+   3. Unpack the 'NetworkAnomalyCatcher.rar' archive. For example, you can do it with [WinRAR](http://www.win-rar.ru/download/) program. Now you are ready to work with NetworkAnomalyCatcher.
+
+### How to use
+
+1. Open the folder where you installed GPSS World program. 
+2. Run gpssw.exe file
+3. Click on button 'Menu' and click on 'Open file'
+4. Select in window file from the unpacked folder of NetworkAnomalyCatcher. Each file contains one method of anomaly detection. Files are named by the name of the method, for exapmle, 'OneClassSVM.gpss'. Select a method that you want to analyze and click on its file.
+5. Click 'Start' button, after program finishes to work you will see the report about analyzed method.                                   
+   
+                     
